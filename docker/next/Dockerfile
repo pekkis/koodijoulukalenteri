@@ -1,7 +1,7 @@
 # syntax=docker.io/docker/dockerfile:1
 
-# Pinned by version and digest: an update is a deliberate change (keep .nvmrc in step).
-FROM node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53 AS base
+# Pinned by version and digest: an update is a deliberate change (keep .nvmrc and devEngines in step).
+FROM node:26.15.1-alpine3.24@sha256:dd6f241b9c59c6b93629e3b597f4581a834bce342b9834a68cd6cb264abe113f AS base
 # The same pnpm as packageManager in package.json, not whatever is newest at build time.
 RUN npm -g i pnpm@12.15.0
 

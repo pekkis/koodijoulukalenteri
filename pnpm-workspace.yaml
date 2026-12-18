@@ -3,6 +3,8 @@ disallowWorkspaceCycles: true
 minimumReleaseAge: 4320
 
 minimumReleaseAgeExclude:
+  # The security release for CVE-2026-143945 (JSON.parse RCE), approved 2026-12-18.
+  - "node@26.15.1"
   - "@next/swc*"
   - "@next/third-parties"
   - "next"
